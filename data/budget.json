@@ -47,9 +47,9 @@
     {
       "category": "景點門票",
       "status": "待確認",
-      "low": 2500,
-      "high": 4500,
-      "notes": "已指定Klook紅鑽尊享來回纜車+凌霄閣428+紅鑽通行證（目前NT$1,283起/人）及杜莎夫人蠟像館另購（目前NT$839起/人）；H2K觀光巴士若加入另計；2027/1/7價格/供應待確認。"
+      "low": 1661,
+      "high": 3661,
+      "notes": "已指定Klook紅鑽尊享來回纜車+凌霄閣428+紅鑽通行證（目前NT$1,283起/人）；H2K觀光巴士若加入另計；2027/1/7價格/供應待確認。"
     },
     {
       "category": "購物",
@@ -67,14 +67,14 @@
     }
   ],
   "totals_per_person_twd": {
-    "all_in_low": 27877.25,
-    "all_in_high": 36657.25,
-    "excluding_airfare_and_hotel_low": 10530,
-    "excluding_airfare_and_hotel_high": 19310
+    "all_in_low": 27038.25,
+    "all_in_high": 35818.25,
+    "excluding_airfare_and_hotel_low": 9691,
+    "excluding_airfare_and_hotel_high": 18471
   },
   "group_totals_twd": {
-    "all_in_low": 111509,
-    "all_in_high": 146629
+    "all_in_low": 108153,
+    "all_in_high": 143273
   },
-  "budget_assessment": "依 TRAVEL_BRIEF，NT$15,000–20,000目標不含機票與住宿；目前不含機票住宿估算NT$10,530–19,310/人，接近目標上限，購物及觀光巴士可能使高端超出。已確認機票與住宿合計NT$69,389/團（含稅無其他費用），折合NT$17,347.25/人；含全程預估約NT$27,877–36,657/人。航班時間已由使用者核對訂位。"
+  "budget_assessment": "依 TRAVEL_BRIEF，NT$15,000–20,000目標不含機票與住宿；目前不含機票住宿估算NT$9,691–18,471/人，購物及觀光巴士可能使高端超出。已確認機票與住宿合計NT$69,389/團（含稅無其他費用），折合NT$17,347.25/人；含全程預估約NT$27,038–35,818/人。航班時間已由使用者核對訂位。"
 }
