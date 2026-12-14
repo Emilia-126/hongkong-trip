@@ -1,6 +1,6 @@
 {
-  "tripTitle": "2027???",
-  "subtitle": "?About Life????????",
+  "tripTitle": "2027香港遊",
+  "subtitle": "《About Life》華仔，我們來了",
   "hotel": {
     "name": "???? Hopewell Hotel",
     "address": "15 Kennedy Road, Wan Chai, Hong Kong",
@@ -447,6 +447,24 @@
         }
       ],
       "source": "https://www.hopewellhotel.com/location/"
+    }
+  ],
+  "airportTransfers": [
+    {
+      "direction": "去程",
+      "date": "2027/01/07 10:10",
+      "route": "香港機場（HKG）→ 合和酒店",
+      "meeting": "抵港 B 出口附近與司機會合。",
+      "wait": "從航班實際抵達起免費等候 60 分鐘；之後每 30 分鐘 HK。航班延誤依預約接送安排處理。",
+      "vehicle": "7 人座車；最多 6 位乘客、4 件行李。"
+    },
+    {
+      "direction": "回程",
+      "date": "2027/01/10 13:30",
+      "route": "合和酒店 → 香港機場（HKG）",
+      "meeting": "飯店 13:30 出發；請提早 5 分鐘到預約上車點。",
+      "wait": "免費等候至 13:50。",
+      "vehicle": "7 人座車；最多 6 位乘客、4 件行李。"
     }
   ]
 }

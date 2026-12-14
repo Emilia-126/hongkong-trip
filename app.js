@@ -59,6 +59,9 @@ function renderBudget() {
   const group = budgetData.group_totals_twd;
   $('#budget-card').innerHTML = `<div class="budget-list">${categories.map((item) => `<div class="budget-line"><span>${esc(item.category)} <small>· ${esc(item.status)}</small></span><b>NT$${formatTwd(item.low)}${item.low === item.high ? '' : `–${formatTwd(item.high)}`}</b></div>`).join('')}</div><div class="budget-total"><small>每人全包估算</small><strong>NT$${formatTwd(totals.all_in_low)}–${formatTwd(totals.all_in_high)}</strong><p>全團約 NT$${formatTwd(group.all_in_low)}–${formatTwd(group.all_in_high)}<br>目標 NT$${budgetData.per_person_target_twd.min.toLocaleString()}–${budgetData.per_person_target_twd.max.toLocaleString()} 為不含機票住宿。</p><span class="budget-alert">不含機票住宿 NT$${formatTwd(totals.excluding_airfare_and_hotel_low)}–${formatTwd(totals.excluding_airfare_and_hotel_high)}／人</span></div>`;
 }
+function renderAirportTransfers() {
+  $('#transfer-cards').innerHTML = trip.airportTransfers.map((transfer) => `<article class="transfer-card"><div class="transfer-card-heading"><span class="transfer-direction">${esc(transfer.direction)}</span><span>${esc(transfer.date)}</span></div><h3>${esc(transfer.route)}</h3><dl><div><dt>會合與出發</dt><dd>${esc(transfer.meeting)}</dd></div><div><dt>等候安排</dt><dd>${esc(transfer.wait)}</dd></div><div><dt>車輛與行李</dt><dd>${esc(transfer.vehicle)}</dd></div></dl></article>`).join('');
+}
 async function start() {
   updateConnectionStatus();
   try {
@@ -73,7 +76,7 @@ async function start() {
     $('#hotel-address').textContent = `${trip.hotel.name} · ${trip.hotel.address}`;
     $('#flight-outbound').textContent = `${trip.flights[0].number} · ${trip.flights[0].departure} → ${trip.flights[0].arrival}`;
     $('#flight-return').textContent = `${trip.flights[1].number} · ${trip.flights[1].departure} → ${trip.flights[1].arrival}`;
-    renderTabs(); renderDay(); renderBudget();
+    renderTabs(); renderDay(); renderBudget(); renderAirportTransfers();
     panel.setAttribute('aria-busy', 'false');
     document.documentElement.dataset.appReady = 'true';
   } catch (error) {

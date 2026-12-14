@@ -1,0 +1,4 @@
+exclude:
+  - attachemt/
+  - AGENTS.md
+  - TRAVEL_BRIEF.md
