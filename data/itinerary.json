@@ -3,8 +3,14 @@
   "subtitle": "《About Life》華仔，我們來了",
   "hotel": {
     "name": "???? Hopewell Hotel",
-    "address": "15 Kennedy Road, Wan Chai, Hong Kong",
-    "map": "https://www.google.com/maps/search/?api=1&query=Hopewell+Hotel+15+Kennedy+Road+Hong+Kong"
+    "address": "香港灣仔堅尼地道15號",
+    "map": "https://www.google.com/maps/search/?api=1&query=Hopewell+Hotel+15+Kennedy+Road+Hong+Kong",
+    "phone": "+852 2620 3000",
+    "checkIn": "15:00",
+    "checkOut": "12:00",
+    "access": "酒店連通堅尼地道與皇后大道東，大堂位於19樓。",
+    "transport": "鄰近港鐵灣仔站，步行約 3–10 分鐘；樓下即為合和商場。",
+    "lobbyFloor": 19
   },
   "flights": [
     {

@@ -73,7 +73,12 @@ async function start() {
     $('#brand-title').innerHTML = `${esc(trip.tripTitle)}<small>JAN 07—10 · 2027</small>`;
     $('#trip-subtitle').textContent = trip.subtitle;
     $('#hotel-map-link').href = trip.hotel.map;
-    $('#hotel-address').textContent = `${trip.hotel.name} · ${trip.hotel.address}`;
+    $('#hotel-address').textContent = trip.hotel.address;
+    $('#hotel-details').textContent = `入住 ${trip.hotel.checkIn}｜退房 ${trip.hotel.checkOut}｜大堂位於${trip.hotel.lobbyFloor}樓`;
+    $('#hotel-transport').textContent = trip.hotel.access + trip.hotel.transport;
+    $('#hotel-phone').href = `tel:${trip.hotel.phone.replace(/\s/g, '')}`;
+    $('#hotel-phone').textContent = `電話：${trip.hotel.phone}`;
+    $('#hotel-map-details').href = trip.hotel.map;
     $('#flight-outbound').textContent = `${trip.flights[0].number} · ${trip.flights[0].departure} → ${trip.flights[0].arrival}`;
     $('#flight-return').textContent = `${trip.flights[1].number} · ${trip.flights[1].departure} → ${trip.flights[1].arrival}`;
     renderTabs(); renderDay(); renderBudget(); renderAirportTransfers();
