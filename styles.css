@@ -89,3 +89,39 @@ body{padding-bottom:env(safe-area-inset-bottom)}
 .is-packed .packing-item span{text-decoration:line-through;color:#93899a}
 .packing-storage-note{font-size:10px;color:var(--muted);text-align:center;margin:18px 0 0}
 @media(max-width:600px){.packing-main{padding:34px 17px 42px}.par-card{padding:19px 17px}.packing-category{padding:16px}.packing-category-heading h2{font-size:17px}.packing-item{font-size:12px;padding:13px 2px}.par-links{display:grid;gap:9px}.packing-page footer{padding-bottom:calc(18px + env(safe-area-inset-bottom))}}
+/* About Life campaign palette: dusk blue, soft rose and forest green */
+:root{--paper:#f3f6f7;--ink:#253638;--muted:#718084;--red:#34785d;--red-dark:#245d49;--green:#34745a;--line:#d9e3e5;--card:#fffdfb;--sand:#e9e3dc}
+body{background:var(--paper);color:var(--ink)}
+.topbar{background:#f7f9fa}
+.brand-mark{background:#34785d}
+.hotel-chip{background:#fbfcfc;border-color:var(--line)}
+.eyebrow,.over-icon,.overview em,.event time,.essentials li>span{color:#34785d}
+.hero-lede{color:#5f7073}
+.trip-facts{color:#647477}
+.trip-facts i{background:#d6949b}
+.hero-art{position:relative;width:min(100%,420px);height:auto;aspect-ratio:1/1;justify-self:end;margin:0;overflow:hidden;border-radius:22px;background:#e8eff2;box-shadow:0 20px 50px rgba(46,79,77,.12)}
+.hero-image{display:block;width:100%;height:100%;object-fit:contain}
+.day-tab{color:#627477}
+.day-tab:hover{border-color:#8ab19e}
+.day-tab[aria-selected=true]{background:#34745a;border-color:#34745a}
+.day-pill{background:#f4e3e3;color:#765054}
+.event time,.event a,.food-link,.map-link,footer a{color:#245d49}
+.timeline:before{background:#d5e1df}
+.event .dot{border-color:#34785d}
+.event.done .dot,.check:checked{background:#34745a;border-color:#34745a}
+.side-card{background:#edf2ef}
+.transport-row{border-color:#d9e3e5}
+.note-box textarea{background:#fffdfb;outline-color:#8ab19e}
+.budget-card{background:#294f45;color:#f8faf7}
+.budget-line span,.budget-total small,.budget-total p{color:#d5e3dc}
+.budget-total{border-color:rgba(231,241,235,.24)}
+.budget-alert{border-color:rgba(232,184,177,.65);color:#f0c8c0}
+.cache-status{color:#34745a}
+.transfer-card,.packing-category{background:#fffdfb;border-color:#d9e3e5}
+.transfer-direction,.packing-category-heading>span{background:#e8f0eb;color:#245d49}
+.par-card{background:#eef3f2;border-color:#d9e3e5}
+.par-links a,.packing-cta{color:#245d49}
+.progress-track{background:#dfe8e5}
+.progress-track span{background:linear-gradient(90deg,#d6949b,#34785d)}
+.packing-item input:checked{background:#34745a;border-color:#34745a}
+@media(max-width:760px){.hero-art{width:min(100%,360px);height:auto;aspect-ratio:1/1;justify-self:center;border-radius:17px}.hero-image{object-fit:contain}}

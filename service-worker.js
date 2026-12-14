@@ -1,9 +1,10 @@
 const CACHE_PREFIX = 'hk-mobile-planner-';
-const CACHE_NAME = `${CACHE_PREFIX}v5`;
+const CACHE_NAME = `${CACHE_PREFIX}v7`;
 const APP_FILES = [
   './', './index.html', './packing.html', './styles.css', './app.js', './packing.js', './manifest.json',
   './data/itinerary.json', './data/budget.json', './data/packing.json',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'
+  './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
+  './icons/Andy.jpg'
 ];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
