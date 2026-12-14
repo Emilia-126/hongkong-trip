@@ -57,6 +57,7 @@ function renderBudget() {
   const categories = budgetData.categories_per_person_twd;
   const totals = budgetData.totals_per_person_twd;
   const group = budgetData.group_totals_twd;
+  $('#budget-overview').textContent = `NT$${formatTwd(totals.all_in_low)}–${formatTwd(totals.all_in_high)}`;
   $('#budget-card').innerHTML = `<div class="budget-list">${categories.map((item) => `<div class="budget-line"><span>${esc(item.category)} <small>· ${esc(item.status)}</small></span><b>NT$${formatTwd(item.low)}${item.low === item.high ? '' : `–${formatTwd(item.high)}`}</b></div>`).join('')}</div><div class="budget-total"><small>每人全包估算</small><strong>NT$${formatTwd(totals.all_in_low)}–${formatTwd(totals.all_in_high)}</strong><p>全團約 NT$${formatTwd(group.all_in_low)}–${formatTwd(group.all_in_high)}<br>目標 NT$${budgetData.per_person_target_twd.min.toLocaleString()}–${budgetData.per_person_target_twd.max.toLocaleString()} 為不含機票住宿。</p><span class="budget-alert">不含機票住宿 NT$${formatTwd(totals.excluding_airfare_and_hotel_low)}–${formatTwd(totals.excluding_airfare_and_hotel_high)}／人</span></div>`;
 }
 function renderAirportTransfers() {

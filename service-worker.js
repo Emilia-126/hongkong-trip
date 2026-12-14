@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'hk-mobile-planner-';
-const CACHE_NAME = `${CACHE_PREFIX}v7`;
+const CACHE_NAME = `${CACHE_PREFIX}v8`;
 const APP_FILES = [
   './', './index.html', './packing.html', './styles.css', './app.js', './packing.js', './manifest.json',
   './data/itinerary.json', './data/budget.json', './data/packing.json',
