@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7fb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="2027香港遊">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <title id="page-title">2027香港遊｜香港四日行程</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="香港旅程首頁"><span class="brand-mark">HK</span><span id="brand-title">2027香港遊<small>JAN 07—10 · 2027</small></span></a>
+    <a class="hotel-chip" id="hotel-map-link" href="https://www.google.com/maps/search/?api=1&query=Hopewell+Hotel+15+Kennedy+Road+Hong+Kong" target="_blank" rel="noreferrer">⌂　合和酒店 <span>每日起點・終點 ↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HONG KONG · 4 DAYS / 3 NIGHTS</p>
+        <h1 id="trip-title">2027香港遊</h1>
+        <p class="hero-lede" id="trip-subtitle">《About Life》華仔，我們來了</p>
+        <div class="trip-facts"><span>01.07 — 01.10</span><i></i><span>4 位旅人</span><i></i><span>3 晚合和酒店</span></div>
+        <p class="cache-status" id="offline-status" role="status" aria-live="polite">正在檢查離線資料…</p>
+      </div>
+      <div class="hero-art" aria-label="香港城市剪影插畫">
+        <div class="sun"></div><div class="moonline"></div><div class="peak">太平山</div>
+        <div class="skyline"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        <div class="harbour"></div><div class="boat"><span></span></div>
+        <span class="art-caption">VICTORIA HARBOUR · 22°16′N</span>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="旅程摘要">
+      <div><span class="over-icon">✈</span><span><small>去程</small><strong id="flight-outbound">CI903 · 08:00 → 10:10</strong><em>已與訂位核對</em></span></div>
+      <div><span class="over-icon">⌂</span><span><small>住宿</small><strong>Hopewell Hotel · 全景房 2 間</strong><em>3 晚・全團 NT$36,345</em></span></div>
+      <div><span class="over-icon">✈</span><span><small>回程</small><strong id="flight-return">CI916 · 17:35 → 19:20</strong><em>已與訂位核對</em></span></div>
+      <div><span class="over-icon">◎</span><span><small>旅程預算</small><strong>NT$27,877–36,657</strong><em>每人全包估算</em></span></div>
+    </section>
+
+    <section class="planner" id="itinerary">
+      <div class="section-heading"><div><p class="eyebrow">YOUR TRIP, AT A GLANCE</p><h2>四日行程</h2></div><p>點選日期查看細節<br>完成狀態與備註會保存在此裝置</p></div>
+      <div class="day-tabs" role="tablist" aria-label="選擇行程日"></div>
+      <div class="day-panel" id="day-panel" role="tabpanel" aria-busy="true"><p>正在載入四日行程…</p></div>
+    </section>
+
+    <section class="budget-section" id="budget">
+      <div class="section-heading"><div><p class="eyebrow">A LITTLE PLANNING</p><h2>旅費概覽</h2></div><p>每人估算金額・新台幣</p></div>
+      <div class="budget-card" id="budget-card"></div>
+    </section>
+
+    <section class="essentials" id="notes">
+      <div><p class="eyebrow">BEFORE YOU GO</p><h2>出發前，<br>還有幾件事。</h2></div>
+      <ul>
+        <li><span>06</span><p><strong>飯店地址</strong><small id="hotel-address">合和酒店 Hopewell Hotel · 15 Kennedy Road, Wan Chai, Hong Kong</small></p></li>
+        <li><span>07</span><p><strong>加入 iPhone 主畫面</strong><small>以 Safari 開啟網站，點選「分享」→「加入主畫面」。首次請在線上開啟，之後可離線查看已快取的行程資料。</small></p></li>
+        <li><span>01</span><p><strong>核對航班與飯店憑證</strong><small>CI903 08:00–10:10、CI916 17:35–19:20，已由旅伴核對訂位。</small></p></li>
+        <li><span>02</span><p><strong>確認演唱會場館與集合點</strong><small>影響 Day 2 往返交通與散場後能否搭船。</small></p></li>
+        <li><span>03</span><p><strong>確認九龍灣取件時段</strong><small>Day 1 取件時間會影響太平山纜車候車緩衝。</small></p></li>
+        <li><span>04</span><p><strong>出發前再核對營業時間</strong><small>餐廳、渡輪、山頂纜車及景點資訊可能調整。</small></p></li>
+      <li><span>05</span><p><strong>機場接送憑證</strong><small>去程10:10機場接人，回程13:30合和酒店出發。<a href="attachemt/20270107_%E6%A9%9F%E6%8E%A5%28%E5%8E%BB%E7%A8%8B%29.pdf" target="_blank" rel="noreferrer">去程PDF ↗</a>　<a href="attachemt/20270110_%E6%A9%9F%E6%8E%A5%28%E5%9B%9E%E7%A8%8B%29.pdf" target="_blank" rel="noreferrer">回程PDF ↗</a></small></p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer><span>2027香港遊 <b>·</b> 2027</span><a href="docs/itinerary.md">查看完整行程文件 ↗</a><a href="docs/deployment.md">GitHub Pages 部署 ↗</a></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "2027香港遊｜四日 Mobile Travel Planner",
+  "short_name": "2027香港遊",
+  "description": "香港四日行程、交通、餐廳與預算離線規劃",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbf7fb",
+  "theme_color": "#fbf7fb",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "tripTitle": "2027???",
+  "subtitle": "?About Life????????",
+  "hotel": {
+    "name": "???? Hopewell Hotel",
+    "address": "15 Kennedy Road, Wan Chai, Hong Kong",
+    "map": "https://www.google.com/maps/search/?api=1&query=Hopewell+Hotel+15+Kennedy+Road+Hong+Kong"
+  },
+  "flights": [
+    {
+      "number": "CI903",
+      "date": "2027-01-07",
+      "route": "?? T2 ? ??",
+      "departure": "08:00",
+      "arrival": "10:10"
+    },
+    {
+      "number": "CI916",
+      "date": "2027-01-10",
+      "route": "?? ? ?? T2",
+      "departure": "17:35",
+      "arrival": "19:20"
+    }
+  ],
+  "days": [
+    {
+      "date": "1/7（四）",
+      "label": "抵達・太平山",
+      "title": "煲仔飯、取唱片與山頂日落",
+      "tag": "日落約 17:54｜Klook紅鑽通道",
+      "budget": "NT$3,500–5,000",
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Hopewell+Hotel+Hong+Kong&destination=Victoria+Peak+Hong+Kong&waypoints=Hing+Kee+Claypot+Rice+Yau+Ma+Tei|Billion+Centre+Kowloon+Bay",
+      "route": [
+        {
+          "type": "地鐵",
+          "detail": "酒店至油麻地可搭港鐵；留意步行與轉乘時間"
+        },
+        {
+          "type": "計程車",
+          "detail": "興記 → 億京中心 → 花園道纜車站，優先省時"
+        },
+        {
+          "type": "步行",
+          "detail": "山頂凌霄閣、觀景處按體力慢逛"
+        }
+      ],
+      "food": [
+        {
+          "name": "興記菜館",
+          "detail": "廟街煲仔飯；油麻地廟街12、14、15、17、19號地舖。約 HK$90–150/人；13:30開門時段及候位出發前再核。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Hing+Kee+Claypot+Rice+Temple+Street+Yau+Ma+Tei"
+        },
+        {
+          "name": "山頂簡餐備選",
+          "detail": "山頂餐飲依當日營業與候位選擇，價格待確認。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Peak+Galleria+restaurants"
+        }
+      ],
+      "events": [
+        {
+          "time": "08:00",
+          "title": "CI903 桃園起飛",
+          "detail": "使用者已核對訂位時間；預計10:10抵達香港。",
+          "map": "",
+          "id": "2027-01-07::CI903 桃園起飛"
+        },
+        {
+          "time": "10:10",
+          "title": "抵港、前往合和酒店",
+          "detail": "已預約接送；於抵港B出口附近與司機會合，車輛7人座（最多6人及4件行李）。",
+          "map": "",
+          "id": "2027-01-07::抵港、前往合和酒店"
+        },
+        {
+          "time": "約12:00",
+          "title": "出發往油麻地",
+          "detail": "酒店至廟街搭港鐵或的士；興記目前資料列13:30開門，提早抵達可在附近散步。",
+          "map": "",
+          "id": "2027-01-07::出發往油麻地"
+        },
+        {
+          "time": "13:30",
+          "title": "興記菜館午餐",
+          "detail": "廟街煲仔飯，預留候位；地址與地圖見餐廳卡。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Hing+Kee+Claypot+Rice+Temple+Street+Yau+Ma+Tei",
+          "id": "2027-01-07::興記菜館午餐"
+        },
+        {
+          "time": "14:15",
+          "title": "的士前往億京中心",
+          "detail": "九龍灣宏光道1號，方便省時；實際車程視路況。",
+          "map": "",
+          "id": "2027-01-07::的士前往億京中心"
+        },
+        {
+          "time": "約14:45",
+          "title": "億京中心取唱片及門票",
+          "detail": "預留20–30分鐘；取件時段及最晚領取時間待確認。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Billion+Centre+1+Wang+Kwong+Road+Kowloon+Bay",
+          "id": "2027-01-07::億京中心取唱片及門票"
+        },
+        {
+          "time": "約15:15",
+          "title": "的士前往花園道纜車站",
+          "detail": "建議直接搭的士，依路況預留約25–40分鐘。",
+          "map": "",
+          "id": "2027-01-07::的士前往花園道纜車站"
+        },
+        {
+          "time": "約16:00",
+          "title": "紅鑽套票上山",
+          "detail": "指定套票：【紅鑽尊享 - 特快通道】來回纜車套票 + 凌霄閣摩天台428 + 紅鑽通行證；目前NT$1,283起/人，2027/1/7庫存與結帳價待確認。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Peak+Tram+Lower+Terminus+Hong+Kong",
+          "id": "2027-01-07::紅鑽套票上山"
+        },
+        {
+          "time": "17:54",
+          "title": "太平山日落與夜景",
+          "detail": "日落時刻依香港天文台2027年年曆；先觀景再看夜景。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Victoria+Peak+Hong+Kong",
+          "id": "2027-01-07::太平山日落與夜景"
+        },
+        {
+          "time": "傍晚至晚上",
+          "title": "杜莎夫人蠟像館（另購票）",
+          "detail": "蠟像館票另外買，目前NT$839起/人；能否排入取決於取件、上山與日落停留時間。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Madame+Tussauds+Hong+Kong",
+          "id": "2027-01-07::杜莎夫人蠟像館（另購票）"
+        },
+        {
+          "time": "晚上",
+          "title": "返回合和酒店",
+          "detail": "纜車下山後按候車及體力選的士或港鐵。",
+          "map": "",
+          "id": "2027-01-07::返回合和酒店"
+        }
+      ],
+      "source": "https://www.weather.gov.hk/tc/gts/astron2027/files/2027rise-set.pdf"
+    },
+    {
+      "date": "1/8（五）",
+      "label": "尖沙咀・演唱會",
+      "title": "海港散步，夜裡聽華仔唱歌",
+      "tag": "18:00 集合｜20:00 開演｜預計22:30散場",
+      "budget": "NT$1,500–3,000",
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Avenue+of+Stars+Hong+Kong&destination=Hopewell+Hotel+Hong+Kong",
+      "route": [
+        {
+          "type": "地鐵",
+          "detail": "灣仔 → 尖沙咀/尖東約20–30分"
+        },
+        {
+          "type": "步行",
+          "detail": "星光大道與維港海濱，午餐餐廳依位置選"
+        },
+        {
+          "type": "天星小輪",
+          "detail": "22:30散場後趕船條件式；不保證趕上，備用港鐵/的士"
+        }
+      ],
+      "food": [
+        {
+          "name": "蘭芳園（尖沙咀店）",
+          "detail": "港式奶茶、蔥油雞扒撈丁、奶油豬仔包；彌敦道36–44號重慶大廈地庫S09號舖。第三方列10:30–18:00，人均約HK$50–100估算。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Lan+Fong+Yuen+Shop+S09+Chungking+Mansions+Tsim+Sha+Tsui"
+        },
+        {
+          "name": "鍋邊素備選 Sangeetha Vegetarian",
+          "detail": "全素南印度餐廳；若選擇鍋邊素，點餐時確認蛋奶、湯底與共用器具。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Sangeetha+Vegetarian+East+Tsim+Sha+Tsui"
+        },
+        {
+          "name": "緻素坊 Veggie Kingdom",
+          "detail": "粵式素點心/素菜，尖沙咀廣東道120號海威商業中心7樓；約 HK$101–200/人，建議核對營業及訂位。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Veggie+Kingdom+Tsim+Sha+Tsui"
+        },
+        {
+          "name": "沿路小吃",
+          "detail": "雞蛋仔、蛋撻、豆腐花等；鍋邊素需向店家確認蛋奶、豬油、湯底及共用鍋具。",
+          "map": "https://www.google.com/maps/search/?api=1&query=vegetarian+snacks+Tsim+Sha+Tsui"
+        }
+      ],
+      "events": [
+        {
+          "time": "09:30",
+          "title": "合和酒店出發",
+          "detail": "搭港鐵前往尖沙咀/尖東，約20–30分鐘估時。",
+          "map": "",
+          "id": "2027-01-08::合和酒店出發"
+        },
+        {
+          "time": "10:30",
+          "title": "星光大道、維港海濱",
+          "detail": "散步約1.5–2小時；戶外景點，依天氣調整。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Avenue+of+Stars+Hong+Kong",
+          "id": "2027-01-08::星光大道、維港海濱"
+        },
+        {
+          "time": "12:30",
+          "title": "蘭芳園午餐",
+          "detail": "尖沙咀重慶大廈分店；從星光大道步行約10–15分鐘，營業資訊與候位行前核對。",
+          "map": "",
+          "id": "2027-01-08::蘭芳園午餐"
+        },
+        {
+          "time": "14:00",
+          "title": "尖沙咀自由活動",
+          "detail": "購物、休息並保留往演唱會集合點的交通時間。",
+          "map": "",
+          "id": "2027-01-08::尖沙咀自由活動"
+        },
+        {
+          "time": "17:00",
+          "title": "前往演唱會集合點",
+          "detail": "18:00集合、20:00開演；場館與集合地址待提供。",
+          "map": "",
+          "id": "2027-01-08::前往演唱會集合點"
+        },
+        {
+          "time": "22:30",
+          "title": "演唱會預計結束",
+          "detail": "若場館在尖沙咀附近且快速離場，可嘗試往尖沙咀天星碼頭。",
+          "map": "",
+          "id": "2027-01-08::演唱會預計結束"
+        },
+        {
+          "time": "22:30–22:50",
+          "title": "天星小輪回灣仔（緊湊備案）",
+          "detail": "週五目前班次末段在此時窗；僅20分鐘接駁，趕不上則港鐵或的士回酒店。",
+          "map": "",
+          "id": "2027-01-08::天星小輪回灣仔（緊湊備案）"
+        }
+      ],
+      "source": "https://www.starferry.com.hk/en/service"
+    },
+    {
+      "date": "1/9（六）",
+      "label": "上環・中環",
+      "title": "老街尋寶，叮叮車慢遊中環",
+      "tag": "伴手禮・大館・落日飛車",
+      "budget": "NT$1,500–3,500",
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Hopewell+Hotel+Hong+Kong&destination=Central+Pier+6+Hong+Kong&waypoints=Cheung+Hing+Tea+Hong+18+Queen%27s+Road+West|Wong+Wing+Kee+Sheung+Wan|Lemon+King+Wing+Kut+Street|Tai+Kwun+Central|Kung+Lee+Herbal+Tea",
+      "route": [
+        {
+          "type": "地鐵",
+          "detail": "合和酒店 → 上環約15–25分"
+        },
+        {
+          "type": "步行",
+          "detail": "祥興茶行、王榮記、檸檬王串聯採買"
+        },
+        {
+          "type": "叮叮車",
+          "detail": "西港城/上環短程搭往中環；非省時路線"
+        },
+        {
+          "type": "步行",
+          "detail": "半山扶手電梯 → 大館 → 公利甜點"
+        },
+        {
+          "type": "開篷觀光巴士",
+          "detail": "H2K落日夜景候選；2027/1/9班次待確認"
+        }
+      ],
+      "food": [
+        {
+          "name": "添好運（香港站店）",
+          "detail": "香港站L1樓HOK 12A及12B舖；OpenRice列人均HK$51–100，按點餐及最新菜單為準。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Tim+Ho+Wan+Shop+12A+Hong+Kong+Station+Central"
+        },
+        {
+          "name": "公利真料竹蔗水",
+          "detail": "荷李活道60號地下；竹蔗水、蔗汁糕。價格與當日營業時間待確認。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kung+Lee+60+Hollywood+Road+Central"
+        },
+        {
+          "name": "上環午餐",
+          "detail": "上環在地小店，現場按店家營業與同行口味選擇；不安排雲吞麵。",
+          "map": "https://www.google.com/maps/search/?api=1&query=local+Hong+Kong+food+Sheung+Wan"
+        },
+        {
+          "name": "伴手禮",
+          "detail": "王榮記陳皮梅/話梅、檸檬王甘草檸檬、祥興茶葉。品項價格依店家標示。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Sheung+Wan+souvenir+shops"
+        }
+      ],
+      "events": [
+        {
+          "time": "09:00",
+          "title": "合和酒店出發往上環",
+          "detail": "港鐵約15–25分鐘估時；抵達後以步行串聯店家。",
+          "map": "",
+          "id": "2027-01-09::合和酒店出發往上環"
+        },
+        {
+          "time": "09:30",
+          "title": "祥興茶行",
+          "detail": "茶葉/咖啡豆；現址資料與舊地址有差異，出發前核實。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Cheung+Hing+Tea+Hong+18+Queen%27s+Road+West+Hong+Kong",
+          "id": "2027-01-09::祥興茶行"
+        },
+        {
+          "time": "10:00",
+          "title": "王榮記菓子廠",
+          "detail": "上環蘇杭街52號；陳皮梅、話梅及涼果。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Wong+Wing+Kee+52+Suhang+Street+Sheung+Wan",
+          "id": "2027-01-09::王榮記菓子廠"
+        },
+        {
+          "time": "10:45",
+          "title": "檸檬王",
+          "detail": "上環永吉街18號；官方列10:00–18:30。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Lemon+King+18+Wing+Kut+Street+Sheung+Wan",
+          "id": "2027-01-09::檸檬王"
+        },
+        {
+          "time": "11:30",
+          "title": "完成上環伴手禮採買",
+          "detail": "收尾祥興茶行、王榮記、檸檬王；午餐改排添好運。",
+          "map": "",
+          "id": "2027-01-09::完成上環伴手禮採買"
+        },
+        {
+          "time": "11:45",
+          "title": "叮叮車短程體驗",
+          "detail": "從西港城/上環方向搭至中環，約15–25分鐘估時，依等車及路況調整。",
+          "map": "",
+          "id": "2027-01-09::叮叮車短程體驗"
+        },
+        {
+          "time": "13:45",
+          "title": "中環半山扶手電梯",
+          "detail": "午間為上行；沿路步行至大館方向。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Central+Mid-Levels+Escalator",
+          "id": "2027-01-09::中環半山扶手電梯"
+        },
+        {
+          "time": "15:00",
+          "title": "大館",
+          "detail": "中環荷李活道10號，約1–1.5小時；展覽個別時段/票務另核。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Tai+Kwun+10+Hollywood+Road+Central",
+          "id": "2027-01-09::大館"
+        },
+        {
+          "time": "16:30",
+          "title": "荷李活道甜點與散步",
+          "detail": "公利真料竹蔗水；地址荷李活道60號。",
+          "map": "",
+          "id": "2027-01-09::荷李活道甜點與散步"
+        },
+        {
+          "time": "18:30候選",
+          "title": "落日飛車：H2K夜賞香港",
+          "detail": "中環碼頭搭開篷雙層觀光巴士觀夜景；現有旅遊資料列晚間班次，2027/1/9是否行駛、實際時刻與票價待確認。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Central+Ferry+Pier+6+Hong+Kong",
+          "id": "2027-01-09::落日飛車：H2K夜賞香港"
+        },
+        {
+          "time": "晚上",
+          "title": "回合和酒店",
+          "detail": "觀光巴士回到中環後搭港鐵/的士返回灣仔。",
+          "map": "",
+          "id": "2027-01-09::回合和酒店"
+        }
+      ],
+      "source": "https://www.discoverhongkong.com/eng/deals/hong-kong-night-bus-tour.html"
+    },
+    {
+      "date": "1/10（日）",
+      "label": "灣仔・返台",
+      "title": "自由散步，燒鵝後赴機場",
+      "tag": "13:30 飯店出發｜CI916 17:35",
+      "budget": "NT$800–1,500",
+      "map": "https://www.google.com/maps/dir/?api=1&origin=Hopewell+Hotel+Hong+Kong&destination=Hong+Kong+International+Airport&waypoints=Lee+Tung+Avenue+Wan+Chai|Kam%27s+Roast+Goose+Wan+Chai",
+      "route": [
+        {
+          "type": "步行",
+          "detail": "合和酒店與利東街約5–10分"
+        },
+        {
+          "type": "步行",
+          "detail": "甘牌燒鵝約10–15分，午餐後回酒店取行李"
+        },
+        {
+          "type": "計程車",
+          "detail": "13:30酒店直達機場，帶行李優先；預留60–90分"
+        },
+        {
+          "type": "機場快綫",
+          "detail": "可替代方案，需經香港站轉乘"
+        }
+      ],
+      "food": [
+        {
+          "name": "甘牌燒鵝午餐",
+          "detail": "灣仔軒尼詩道226號地下；約 HK$100–180/人；官方11:30開門，建議準時到並留候位緩衝。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kam%27s+Roast+Goose+226+Hennessy+Road"
+        },
+        {
+          "name": "自由時間小吃",
+          "detail": "不安排早餐；上午自由活動，按利東街周邊營業店家選小吃。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Lee+Tung+Avenue+Wan+Chai"
+        }
+      ],
+      "events": [
+        {
+          "time": "上午",
+          "title": "自由時間／利東街",
+          "detail": "不排早餐；可慢逛利東街，之後回酒店整理行李。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Lee+Tung+Avenue+Wan+Chai",
+          "id": "2027-01-10::自由時間／利東街"
+        },
+        {
+          "time": "11:15",
+          "title": "步行前往甘牌燒鵝",
+          "detail": "提前到店候位；營業時間及即時等候情況請當日確認。",
+          "map": "",
+          "id": "2027-01-10::步行前往甘牌燒鵝"
+        },
+        {
+          "time": "11:30",
+          "title": "甘牌燒鵝午餐",
+          "detail": "灣仔軒尼詩道226號；約HK$100–180/人。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Kam%27s+Roast+Goose+226+Hennessy+Road",
+          "id": "2027-01-10::甘牌燒鵝午餐"
+        },
+        {
+          "time": "12:20",
+          "title": "回酒店取行李",
+          "detail": "退房與寄存安排依酒店規定；確保13:30準時離店。",
+          "map": "",
+          "id": "2027-01-10::回酒店取行李"
+        },
+        {
+          "time": "13:30",
+          "title": "合和酒店出發赴機場",
+          "detail": "已預約接送，憑證列免費等候至13:50；請提早5分鐘到指定上車點。",
+          "map": "",
+          "id": "2027-01-10::合和酒店出發赴機場"
+        },
+        {
+          "time": "17:35",
+          "title": "CI916香港起飛",
+          "detail": "使用者已核對訂位時間；預計19:20抵達桃園。",
+          "map": "https://www.google.com/maps/search/?api=1&query=Hong+Kong+International+Airport",
+          "id": "2027-01-10::CI916香港起飛"
+        }
+      ],
+      "source": "https://www.hopewellhotel.com/location/"
+    }
+  ]
+}
