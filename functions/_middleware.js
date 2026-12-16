@@ -60,7 +60,7 @@ function loginPage(message = '') {
       'Cache-Control': 'no-store, max-age=0',
       'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'",
       'X-Content-Type-Options': 'nosniff',
-      'Referrer-Policy': 'no-referrer'
+      'Referrer-Policy': 'same-origin'
     }
   });
 }
@@ -104,7 +104,7 @@ function constantTimeEqual(left, right) {
 function sameOrigin(request) {
   const expectedOrigin = new URL(request.url).origin;
   const origin = request.headers.get('Origin');
-  if (origin) {
+  if (origin && origin !== 'null') {
     try {
       return new URL(origin).origin === expectedOrigin;
     } catch {
@@ -112,15 +112,17 @@ function sameOrigin(request) {
     }
   }
 
-  // Some browser or preview flows omit Origin on a form POST. If so, accept
-  // only a Referer from the same origin; requests without either stay blocked.
+  // Some browser or preview flows send an opaque Origin on a form POST. In
+  // that case, accept only a Referer from the same origin; otherwise stay blocked.
   const referer = request.headers.get('Referer');
-  if (!referer) return false;
-  try {
-    return new URL(referer).origin === expectedOrigin;
-  } catch {
-    return false;
+  if (referer) {
+    try {
+      if (new URL(referer).origin === expectedOrigin) return true;
+    } catch {
+      // Fall through to the browser's Fetch Metadata signal.
+    }
   }
+  return request.headers.get('Sec-Fetch-Site') === 'same-origin';
 }
 
 async function getAttemptState(kv, key) {
