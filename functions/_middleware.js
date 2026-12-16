@@ -102,8 +102,25 @@ function constantTimeEqual(left, right) {
 }
 
 function sameOrigin(request) {
+  const expectedOrigin = new URL(request.url).origin;
   const origin = request.headers.get('Origin');
-  return origin && origin === new URL(request.url).origin;
+  if (origin) {
+    try {
+      return new URL(origin).origin === expectedOrigin;
+    } catch {
+      return false;
+    }
+  }
+
+  // Some browser or preview flows omit Origin on a form POST. If so, accept
+  // only a Referer from the same origin; requests without either stay blocked.
+  const referer = request.headers.get('Referer');
+  if (!referer) return false;
+  try {
+    return new URL(referer).origin === expectedOrigin;
+  } catch {
+    return false;
+  }
 }
 
 async function getAttemptState(kv, key) {
