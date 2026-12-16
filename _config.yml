@@ -1,4 +1,7 @@
 exclude:
   - attachemt/
+  - backups/
+  - tmp/
+  - dist/
   - AGENTS.md
   - TRAVEL_BRIEF.md

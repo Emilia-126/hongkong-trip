@@ -1,0 +1,60 @@
+{
+  "title": "香港行前打包清單",
+  "tripDates": "2027/01/07–01/10",
+  "visa": {
+    "title": "香港入境登記提醒",
+    "detail": "符合資格的台灣居民可免費線上申請預辦入境登記（PAR），輸入資料後即時顯示結果。成功後須列印 A4 通知書並簽名，入境時連同返台旅行證件出示。登記有效期為兩個月、可入境兩次，每次逗留最多30天；返台旅行證件在申請及抵港時均須至少有效六個月。資格與證件要求依每位旅客情況而異。",
+    "applyUrl": "https://www.gov.hk/en/apps/immdes2taiwanparreg.htm",
+    "infoUrl": "https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_taiwan_residents.html",
+    "applyLabel": "前往 GovHK 線上申請 ↗",
+    "infoLabel": "香港入境處資格與辦理說明 ↗"
+  },
+  "categories": [
+    {
+      "id": "documents",
+      "name": "重要文件與隨身物品",
+      "items": [
+        {"id":"passport","label":"護照／返台旅行證件"},
+        {"id":"par-notice","label":"香港預辦入境登記通知書（符合資格者）"},
+        {"id":"insurance","label":"旅遊保險資料與緊急聯絡資訊"},
+        {"id":"concert-ticket","label":"演唱會電子票或取票資料"},
+        {"id":"wallet","label":"錢包、信用卡與少量港幣"},
+        {"id":"octopus","label":"八達通或其他交通付款方式"}
+      ]
+    },
+    {
+      "id": "electronics",
+      "name": "手機與電子用品",
+      "items": [
+        {"id":"esim-info","label":"eSIM 安裝資料與啟用方式"},
+        {"id":"phone","label":"手機、充電器與充電線"},
+        {"id":"power-bank","label":"行動電源（出發前充飽，並確認航空公司攜帶規定）"},
+        {"id":"adapter","label":"英式三腳插頭轉接器"},
+        {"id":"earbuds","label":"耳機；演唱會耳塞（選帶）"}
+      ]
+    },
+    {
+      "id": "clothing",
+      "name": "衣物與日用品",
+      "items": [
+        {"id":"layers","label":"外套與分層衣物（依出發前天氣調整）"},
+        {"id":"shoes","label":"好走的鞋、襪子、內衣褲與睡衣"},
+        {"id":"rainwear","label":"摺疊傘或輕便雨衣"},
+        {"id":"medicine","label":"個人藥品、處方資料與常用盥洗用品"},
+        {"id":"tissues","label":"面紙、濕紙巾與口罩"},
+        {"id":"shopping-bag","label":"摺疊購物袋或收納袋"}
+      ]
+    },
+    {
+      "id": "door-check",
+      "name": "出門前快速確認",
+      "items": [
+        {"id":"par-approved","label":"確認港簽／預辦入境登記已核准"},
+        {"id":"par-printed","label":"核對通知書資料，A4 列印並簽名"},
+        {"id":"phone-charged","label":"手機與行動電源已充電"},
+        {"id":"esim-ready","label":"eSIM 已依方案設定"},
+        {"id":"carry-on","label":"護照、手機、錢包與演唱會資料已放入隨身包"}
+      ]
+    }
+  ]
+}
