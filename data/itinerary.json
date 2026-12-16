@@ -2,7 +2,7 @@
   "tripTitle": "2027香港遊",
   "subtitle": "《About Life》華仔，我們來了",
   "hotel": {
-    "name": "???? Hopewell Hotel",
+    "name": "合和酒店 Hopewell Hotel",
     "address": "香港灣仔堅尼地道15號",
     "map": "https://www.google.com/maps/search/?api=1&query=Hopewell+Hotel+15+Kennedy+Road+Hong+Kong",
     "phone": "+852 2620 3000",
@@ -16,14 +16,14 @@
     {
       "number": "CI903",
       "date": "2027-01-07",
-      "route": "?? T2 ? ??",
+      "route": "桃園 T2 → 香港",
       "departure": "08:00",
       "arrival": "10:10"
     },
     {
       "number": "CI916",
       "date": "2027-01-10",
-      "route": "?? ? ?? T2",
+      "route": "香港 → 桃園 T2",
       "departure": "17:35",
       "arrival": "19:20"
     }
